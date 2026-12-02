@@ -1,0 +1,105 @@
+{
+  "spark": "3.5.0",
+  "delta": "3.2.0",
+  "notebook_results": [
+    {
+      "run": 1,
+      "notebook": "00_verificacao.ipynb",
+      "status": "passed",
+      "seconds": 3.0
+    },
+    {
+      "run": 1,
+      "notebook": "01_bronze.ipynb",
+      "status": "passed",
+      "seconds": 6.55
+    },
+    {
+      "run": 1,
+      "notebook": "02_prata.ipynb",
+      "status": "passed",
+      "seconds": 8.11
+    },
+    {
+      "run": 1,
+      "notebook": "03_ouro.ipynb",
+      "status": "passed",
+      "seconds": 4.33
+    },
+    {
+      "run": 2,
+      "notebook": "01_bronze.ipynb",
+      "status": "passed",
+      "seconds": 2.56
+    },
+    {
+      "run": 2,
+      "notebook": "02_prata.ipynb",
+      "status": "passed",
+      "seconds": 4.85
+    },
+    {
+      "run": 2,
+      "notebook": "03_ouro.ipynb",
+      "status": "passed",
+      "seconds": 3.4
+    }
+  ],
+  "two_runs_same_business_results": true,
+  "evidence": {
+    "tabelas": {
+      "bronze_clientes": 100,
+      "prata_clientes": 95,
+      "prata_auditoria_duplicatas": 5,
+      "prata_colisoes_codigo": 6,
+      "ouro_resumo": 1,
+      "ouro_por_status": 4,
+      "ouro_por_empresa": 11
+    },
+    "copias_excedentes": 5,
+    "codigos_em_colisao": [
+      "018",
+      "037",
+      "094"
+    ],
+    "indicadores": {
+      "total_registros": 95,
+      "conversoes": 27,
+      "nao_conversoes": 30,
+      "nao_se_aplica": 38,
+      "valor_propostas_ficticio_brl": "3132500.00",
+      "casos_aplicaveis": 57,
+      "conversao_30_dias_pct": "47.37",
+      "dados_ficticios": true
+    }
+  },
+  "adaptations": [
+    "catalog default -> local spark_catalog",
+    "volume URI -> local original CSV"
+  ],
+  "real_aidp_execution": false,
+  "review_date": "2026-12-02",
+  "source_repository": "https://github.com/Gusttavosant/oracle-ai-exp-codex_aidp",
+  "source_commit": "4c81d4000e1f22acece9d473753c3d54f489cd48",
+  "python_local": "3.9.6",
+  "java_local": "Temurin 17.0.21.1+2",
+  "execution_mode": "Local Spark with independent Python namespace per notebook; persisted Delta tables reused between notebooks and runs.",
+  "original_csv_verifier": "passed",
+  "notebook_schema_validation": "passed",
+  "source_sha256": {
+    "clientes.csv": "01bf4c7323b7010dd655ac571f63450d25c8c8fda2af4aa8706a91cb09eec4d5",
+    "Terraform.zip": "6984ba2ddb6a4e57928b35f6dc0dfbf66e5e5db813b1243da2d4d4508856f782"
+  },
+  "notebooks_sha256": {
+    "00_verificacao.ipynb": "9f9445a2ad3020fd4ab057266af7405aa9d5bd0c1a5870a6926fdb697611e0be",
+    "01_bronze.ipynb": "8353eb1ca977522dc3585aebd05d196e1f4fa84b4eec8dc0300aa582ebdb9776",
+    "02_prata.ipynb": "710fc57771868366f811ea9fc5394ef9fdf90534ffe2f37789aa8fc497749b54",
+    "03_ouro.ipynb": "d23440f973c3405135aefd7f09292dc36a3d795b034db9bdf0e909662b951525"
+  },
+  "limitations": [
+    "No OCI Plan, Apply or Destroy executed for V2.",
+    "No real AIDP notebook, workflow, authentication, volume or catalog integration execution.",
+    "Local times are not workshop performance estimates.",
+    "AIDP rehearsal is required before event delivery."
+  ]
+}
