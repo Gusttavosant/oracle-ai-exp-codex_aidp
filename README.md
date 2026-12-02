@@ -1,5 +1,10 @@
 # Workshop: Codex + Oracle AI Data Platform
 
+## Escolha sua trilha
+
+- **Com Codex e Ask AIDP:** siga este tutorial.
+- **Sem assistentes de IA:** acesse a [trilha manual pelo navegador](lab-aidp-manual-v2/README.md).
+
 Tutorial do participante para criar um pipeline de dados com **bronze, prata e ouro** no Oracle AI Data Platform (AIDP), usando o Codex e o plugin Ask AIDP. A infraestrutura inicial roda na sua conta OCI, com Terraform pelo Resource Manager.
 
 Ao terminar, você terá três notebooks, sete tabelas e um job com tarefas dependentes. Executará o mesmo job duas vezes para verificar que a carga não duplica os resultados.
